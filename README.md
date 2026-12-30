@@ -13,7 +13,7 @@ Dalga dalga gelen düşman sürülerine karşı hayatta kalmaya çalıştığın
 
 ## İndir
 
-Son sürüm (29 Aralık 2026, Windows 1.5.4, Android 1.5.5) [Releases](https://github.com/LixueStudio/Blitznaut/releases/latest) sayfasında:
+Son sürüm (30 Aralık 2026, sürüm 1.5.6) [Releases](https://github.com/LixueStudio/Blitznaut/releases/latest) sayfasında:
 
 - **Windows** (10 ve 11, 64 bit): `Blitznaut-Windows.zip` dosyasını bir klasöre çıkar, `Blitznaut.exe` dosyasını aç. Kurulum yok.
 - **Android** (7 ve üstü): `Blitznaut-Android.apk` dosyasını telefonda aç ve kur. Eski sürümün üstüne kurulur, ilerlemen kalır.
